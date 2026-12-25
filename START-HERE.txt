@@ -1,0 +1,26 @@
+HOW TO START
+
+1. Unzip this folder and open it in Claude Code.
+2. Paste the text below.
+
+------------------------------------------------------------
+Read CLAUDE.md and everything in the brief folder, and open the three HTML files in brief/design to see the look.
+
+Then build the Treak Creations website in the site folder: Home, Shop, Sewing Class, Village Walk, Our Story and Contact.
+
+1. Tell me your plan in a few short lines, then start.
+2. Run get-photos.mjs and look at each photo before you use it.
+3. Build Home first. Show it to me at computer size and phone size, and wait for my OK.
+4. After my OK, build the other five pages in the same style.
+5. Check every link, price and phone number against brief/CONTENT.md. Check for text that is cut off and for anything wider than a phone screen.
+6. Help me put it on GitHub Pages as a public test site. Ask me before you create the repository or push anything. Keep noindex on every page.
+7. At the end, give me the test link and a short list of what I still need to ask the owner.
+
+Do not touch the domain treakcreations.org or the Wix site. Do not invent any facts. Use simple English with me.
+------------------------------------------------------------
+
+LATER, WHEN THE OWNER AGREES, PASTE THIS:
+
+------------------------------------------------------------
+Salin, the owner, has agreed to launch. Read brief/LAUNCH.md. First go through the "Before" list with me and stop if anything is missing. Then guide me one step at a time, and wait for me after each step. I will change the DNS myself.
+------------------------------------------------------------
