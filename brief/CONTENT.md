@@ -106,3 +106,7 @@ Left out on purpose: the number of children (out of date), the old opening event
 ## Old addresses
 At launch these old links must send people to the new pages. Make small redirect pages:
 `/about-6` and `/about-1` to our-story, `/online-shopping` to shop, `/special-offers` to sewing-class, `/events` and `/blog` to home. `/village-walk` and `/contact` should open the matching page.
+
+## Full text from the old site (added 26 December 2026)
+The user asked for all the words and photos from https://www.treakcreations.org/ to be on the new site.
+Left out on purpose: the number of children, old event notices, the sample News articles, and photos showing a child's face.
