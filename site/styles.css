@@ -252,7 +252,7 @@ img.wide { width: 100%; height: auto; margin-top: 24px; }
 .gallery img { width: 100%; height: auto; margin-bottom: 16px; break-inside: avoid; }
 .news .gallery { columns: 2 260px; margin-top: 24px; }
 .people { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin: 0; padding: 0; list-style: none; text-align: center; }
-.people img { width: 100%; max-width: 220px; height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 20%; margin: 0 auto 12px; }
+.people img { width: 100%; max-width: 220px; height: auto; aspect-ratio: 2 / 3; object-fit: cover; object-position: 50% 0; margin: 0 auto 12px; }
 .people strong, .people span { display: block; line-height: 1.4; }
 .team h2.see { margin-top: 56px; }
 .team h2.see + p { margin-bottom: 20px; }
