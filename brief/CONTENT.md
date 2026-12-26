@@ -80,6 +80,21 @@ All profits support the school. At the school: please ask before taking any phot
 ## 6. Contact (contact.html)
 Phone, WhatsApp, email, Messenger, address, map link, opening hours when known.
 
+## More from the old site (added 26 December 2026)
+Checked against every page of the old site. The pages in `site/` use these facts.
+
+- **Home and shop:** garments, accessories and souvenirs, made by local people from Treak village. Visitors can also look around the workshop and meet the team. The shop is on the main road to Phnom Krom and Tonle Sap lake. Small repair jobs welcome.
+- **Community Discount Card:** for local community members. Contact us for more information.
+- **Salin:** founder and CEO. Her father was often away. She runs Treak Community Centre with local Cambodian staff, supported by her husband Michael.
+- **Laura:** her father was away for six years in the Second World War. She was very clever. She worked hard to help her children study. She died in 1998, aged 64.
+- **School:** staff are all local Cambodians. Classes add to state school classes. International volunteers help. English and meeting people from many cultures can help students get better paid jobs in tourism. Most support comes from volunteers and donors.
+- **Team roles:** Sear is a seamstress and shop assistant. The old site calls Nirann "head teacher" on one page and "Social Media and Marketing" on another.
+- **Quotes:** the full quotes are on `site/our-story.html`.
+- **Sewing class:** everything is provided. Choose what to make on the day. Apart from the children at the school, visitors may photograph everything else.
+- **Village walk:** the guide is from the village, explains the sights and how the village is changing. Some paths are only for feet or two wheels. You learn how rice is grown.
+
+Left out on purpose: the number of children (out of date), the old opening event and blog post, and the sample articles on the old News pages.
+
 ## Missing: ask the user, do not guess
 1. Shop opening days and hours
 2. Prices for the dress, shirt, dungarees, apron and tote bag

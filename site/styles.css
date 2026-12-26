@@ -164,6 +164,7 @@ h3 { font-size: 30px; }
 .columns h2 { margin-bottom: 16px; }
 .wrap.narrow { max-width: 816px; }
 .narrow > * + * { margin-top: 24px; }
+.card-note { padding-top: 0; }
 .price-box { padding: 28px 32px; }
 .price-box > * + * { margin-top: 16px; }
 .prices { width: 100%; border-collapse: collapse; }
@@ -207,6 +208,7 @@ h3 { font-size: 30px; }
 .team .columns { margin-top: 32px; }
 figure { margin: 0; padding: 28px 32px; background: var(--white); }
 blockquote { margin: 0; }
+blockquote p + p { margin-top: 12px; }
 figcaption { margin-top: 16px; font-weight: 600; }
 .contact .lead { max-width: 620px; margin: 16px 0 36px; }
 .contact h1 { font-size: clamp(42px, 4.8vw, 62px); }
