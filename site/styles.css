@@ -258,8 +258,6 @@ img.wide { width: 100%; height: auto; margin-top: 24px; }
 .team h2.see + p { margin-bottom: 20px; }
 .wrap.about:has(img.wide) { padding-bottom: 64px; }
 .steps + h2, ul + h2 { margin-top: 32px; }
-.team .count { margin-bottom: 24px; }
-
 /* Footer */
 .site-footer { background: var(--dark); color: var(--white); font-size: 16px; }
 .site-footer a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: var(--yellow); }
