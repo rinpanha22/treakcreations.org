@@ -110,3 +110,8 @@ At launch these old links must send people to the new pages. Make small redirect
 ## Full text from the old site (added 26 December 2026)
 The user asked for all the words and photos from https://www.treakcreations.org/ to be on the new site.
 Left out on purpose: the number of children, old event notices, the sample News articles, and photos showing a child's face.
+
+From the user (26 December 2026):
+- The people in the photos agree to be on the website, including visitors.
+- Nirann is head teacher at Treak Community Centre and does social media and marketing at Treak Creations.
+- Six people work at Treak Creations. Volunteers are not counted.
