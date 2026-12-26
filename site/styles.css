@@ -242,7 +242,10 @@ figcaption { margin-top: 16px; font-weight: 600; }
 .site-footer a:hover { color: var(--white); }
 .footer-inner { max-width: 1184px; margin: 0 auto; padding: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px 40px; }
 .footer-inner address { font-style: normal; }
-.footer-links { display: flex; flex-wrap: wrap; align-content: flex-start; gap: 0 16px; }
+.footer-links { display: flex; flex-wrap: wrap; align-content: flex-start; gap: 12px; }
+.site-footer .footer-links a { justify-content: center; width: 44px; height: 44px; border: 2px solid var(--yellow); border-radius: 6px; }
+.site-footer .footer-links a:hover { border-color: var(--white); }
+.footer-links svg { width: 22px; height: 22px; fill: currentColor; }
 
 /* Tablet and phone */
 @media (max-width: 920px) {
