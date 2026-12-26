@@ -32,4 +32,5 @@ The user speaks simple English and is not a full-time developer. Staff may edit 
 - The repository is public. Never commit passwords, keys, private emails or notes about staff.
 - While testing, every page has `<meta name="robots" content="noindex">`, so Google does not list the test site.
 - Do not add a CNAME file or touch the domain before launch.
-- Ask the user before creating the GitHub repository, pushing, or changing any setting.
+- Ask the user before creating the GitHub repository or changing any setting.
+- Publishing ("show me first", agreed by the user): make the change, check it, show screenshots, and wait. Only when the user says "publish", push to `main`, then check that the "Publish website" run succeeded. Never force-push `main`.
